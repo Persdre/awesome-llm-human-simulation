@@ -226,6 +226,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 
 ## 6. LLM Evaluation
 
+- **Synthetic Research Index: A Public Registry of Synthetic Research and Persona-Simulation Tools** (Website, 2026) [[Website](https://syntheticresearchindex.org)] - Records six source-linked evidence checks per tool, a reviewed research feed and an open benchmark protocol (OSRB-001). Founded and funded by Minds (disclosed).
 - 🔥 **AgentPersonaBench: Benchmarking Persona-Driven User Simulation** (arXiv, 2026.10) [[Paper](https://arxiv.org/abs/2610.04379)]
 - 🔥 **SWE-DIVE: Multi-Turn Coding Agent Evaluation with Dynamic User Simulation** (NeurIPS Workshop, 2026) [[Paper](https://arxiv.org/abs/2610.30047)] [[Code](https://github.com/lorenzbrehme/swe-dive_usersim)]
 - 🔥 **Do LLMs Understand Personality? Rethinking Persona Fidelity Evaluation through Structured Behavioral Inference** (EMNLP, 2026) [[Paper](https://arxiv.org/abs/2608.26674)]
