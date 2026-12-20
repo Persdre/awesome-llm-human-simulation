@@ -46,6 +46,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 - **Exploring the Frontiers of LLMs in Psychological Applications: A Comprehensive Review** (arXiv, 2024.01) [[Paper](https://arxiv.org/pdf/2401.01519)]
 - **Towards a Psychological Generalist AI: A Survey of Current Applications of Large Language Models and Future Prospects** (arXiv, 2023.12) [[Paper](https://arxiv.org/abs/2312.04578)]
 - **Using Large Language Models in Psychology** (Nature Reviews Psychology, 2023.10) [[Paper](https://static1.squarespace.com/static/53d29678e4b04e06965e9423/t/6566e06ac95b0b61f8810a99/1701240942374/2023+--+LLMs+psychology.pdf)]
+- **Navigates Like Me: Understanding How People Evaluate Human-Like AI in Video Games** (CHI, 2023.03) [[Paper](https://arxiv.org/abs/2303.02160)]
 - **Emergent Abilities of Large Language Models** (arXiv, 2022.06) [[Paper](https://arxiv.org/pdf/2206.07682)]
 
 ## 2. LLM for Human Behavior Simulation
