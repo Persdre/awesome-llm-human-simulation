@@ -101,6 +101,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 - 🏆 **Generative Agents: Interactive Simulacra of Human Behavior** (UIST, 2023, Best Paper Award) [[Paper](https://arxiv.org/abs/2304.03442)] [[Code](https://github.com/joonspk-research/generative_agents)]
 - **Out of One, Many: Using Language Models to Simulate Human Samples** (Political Analysis, 2023) [[Paper](https://arxiv.org/abs/2209.06899)]
 - **Meet Your Favorite Character: Open-Domain Chatbot Mimicking Fictional Characters with Only a Few Utterances** (arXiv, 2022.04) [[Paper](https://arxiv.org/pdf/2204.10825)]
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## 3. LLM Agent
 
