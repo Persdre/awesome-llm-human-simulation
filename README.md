@@ -253,6 +253,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 
 - 🔥 **Do LLMs Choose Like Humans? Using Cognitive Theory to Evaluate LLM Decision-Making** (Findings of EMNLP, 2026) [[Paper](https://arxiv.org/abs/2609.22225)]
 - 🔥 **Assessing Mentalization in Humans and Large Language Models** (arXiv, 2026.08) [[Paper](https://arxiv.org/abs/2608.26291)]
+- **Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind** (arXiv, 2026.08) [[Paper](https://arxiv.org/abs/2608.00261)]
 - 🔥 **Simulating Human Memory with Language Models** (arXiv, 2026.05) [[Paper](https://arxiv.org/abs/2605.25680)]
 - **Grounded Cognition** (Annual Review of Psychology, 2008) [[Paper](http://barsaloulab.org/Online_Articles/2008-Barsalou-ARP-grounded_cognition.pdf)]
 - **Language and Simulation in Conceptual Processing** (Symbols, Embodiment, and Meaning, 2008) [[Paper](https://barsaloulab.org/Online_Articles/2008-Barsalou_et_al-chap-language_situated_simulation.pdf)]
