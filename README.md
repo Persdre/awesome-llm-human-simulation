@@ -172,6 +172,7 @@ Contributions are welcome! If you would like to add a paper, please open a [pull
 
 ### 5.4 Recommendation System & User Simulation
 
+- **Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions** (arXiv, 2026.12) [[Paper](https://arxiv.org/abs/2612.49042)] [[Code](https://github.com/ZihanChen1995/asking-or-confirming)]
 - 🔥 **Disclosure-Gated User Simulation for Companion-Agent Evaluation** (arXiv, 2026.09) [[Paper](https://arxiv.org/abs/2609.00982)]
 - 🔥 **PersonaForge: Realistic Multi-Turn User Simulation for Agentic Systems** (arXiv, 2026.08) [[Paper](https://arxiv.org/abs/2608.28378)]
 - 🔥 **AutoSim: A Self-Improving User Simulator for Conversational Search Evaluation** (SIGIR-AP, 2026) [[Paper](https://arxiv.org/abs/2610.28054)]
